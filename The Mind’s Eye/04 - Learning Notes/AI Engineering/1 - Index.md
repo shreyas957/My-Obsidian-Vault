@@ -12,3 +12,4 @@ Notes for AI Engineer / FDE (Forward Deployed Engineer) roles.
 ### Tutorials
 1. [[How LLMs Work]]
 2. [[Calling LLM APIs]]
+3. [[Prompt Engineering]]
