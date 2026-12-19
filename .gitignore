@@ -1,2 +1,16 @@
-# Exclude everything inside the .obsidian folder
-#**/The Mind’s Eye/.obsidian
+# Old vault config at the repo root
+/.obsidian/
+
+# Obsidian: keep settings, ignore layout, caches, plugin code and themes
+**/.obsidian/workspace*.json
+**/.obsidian/plugins/*/main.js
+**/.obsidian/plugins/*/styles.css
+**/.obsidian/plugins/*/manifest.json
+**/.obsidian/plugins/obsidian-completr/scanned_words.txt
+**/.obsidian/plugins/obsidian-excalidraw-plugin/data.json
+**/.obsidian/themes/
+
+# OS / Obsidian trash
+.trash/
+.DS_Store
+desktop.ini

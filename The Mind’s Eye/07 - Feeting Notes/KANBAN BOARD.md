@@ -6,6 +6,7 @@ kanban-plugin: board
 
 ## DEFINED
 
+- [ ] Leetcode
 - [ ] JAVA
 - [ ] DBMS - SQL/PSQL
 - [ ] CN
@@ -21,7 +22,6 @@ kanban-plugin: board
 
 ## IN PROGRESS
 
-- [ ] Leetcode
 
 
 ## DONE
